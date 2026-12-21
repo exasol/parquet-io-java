@@ -15,7 +15,11 @@ Objenesis before 3.6 contains a type confusion vulnerability that allows code in
 
 ## Security
 
-* #113: Fixed vulnerability CVE-2026-116486 in dependency `org.objenesis:objenesis:jar:3.3:test`
+* #113: Fixed CVE-2026-116486 (cross-classloader type confusion) in dependency `org.objenesis:objenesis:jar:3.3:test` (CWE-386, score 2.0; fixed in 3.6).
+* #115: Fixed [CVE-2026-150713](https://github.com/luben/zstd-jni/security/advisories/GHSA-6mmm-m5x8-3f7x) (sequence producer use-after-free) in dependency `com.github.luben:zstd-jni:jar:1.5.7-15:compile` (CWE-416, score 6.7; fixed in 1.6.0-2).
+* #116: Fixed [CVE-2026-150714](https://github.com/luben/zstd-jni/security/advisories/GHSA-j5r9-m7fw-rc62) (buffer position race and out-of-bounds read) in dependency `com.github.luben:zstd-jni:jar:1.5.7-15:compile` (CWE-367, score 9.5; fixed in 1.6.0-2).
+* #117: Fixed [CVE-2026-150715](https://github.com/luben/zstd-jni/security/advisories/GHSA-85xc-g9hc-ph9j) (native handle leak) in dependency `com.github.luben:zstd-jni:jar:1.5.7-15:compile` (CWE-772, score 4.0; fixed in 1.6.0-2).
+* #118: Fixed [CVE-2026-150716](https://github.com/luben/zstd-jni/security/advisories/GHSA-grxr-jpr2-94j9) (compression dictionary use-after-free) in dependency `com.github.luben:zstd-jni:jar:1.5.7-15:compile` (CWE-362, score 6.7; fixed in 1.6.0-2).
 
 ## Dependency Updates
 
