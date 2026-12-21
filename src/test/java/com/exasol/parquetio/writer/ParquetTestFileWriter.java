@@ -98,9 +98,7 @@ public class ParquetTestFileWriter {
             case DOUBLE:
                 writer.write(groupFactory.newGroup().append(FIELD_TYPE_NAME, (Double) o));
                 break;
-            case INT96:
-            case BINARY:
-            case FIXED_LEN_BYTE_ARRAY:
+            case INT96, BINARY, FIXED_LEN_BYTE_ARRAY:
                 writer.write(groupFactory.newGroup().append(FIELD_TYPE_NAME, (Binary) o));
                 break;
             default:

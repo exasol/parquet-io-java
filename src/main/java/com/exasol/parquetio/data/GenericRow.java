@@ -1,5 +1,7 @@
 package com.exasol.parquetio.data;
 
+import static java.util.stream.Collectors.toCollection;
+
 import java.util.*;
 
 import org.apache.parquet.schema.MessageType;
@@ -61,11 +63,9 @@ public final class GenericRow implements Row {
 
     @Override
     public List<String> getFieldNames() {
-        final List<String> fieldNames = new ArrayList<>(size());
-        for (final Type type : this.schema.getFields()) {
-            fieldNames.add(type.getName());
-        }
-        return fieldNames;
+        return this.schema.getFields().stream()
+                .map(Type::getName)
+                .collect(toCollection(ArrayList::new));
     }
 
     @Override

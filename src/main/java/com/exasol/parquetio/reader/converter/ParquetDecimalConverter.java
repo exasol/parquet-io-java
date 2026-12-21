@@ -60,8 +60,7 @@ final class ParquetDecimalConverter extends PrimitiveConverter implements Parque
             return getParquetDecimalFromLong(dictionary.decodeToInt(id));
         case INT64:
             return getParquetDecimalFromLong(dictionary.decodeToLong(id));
-        case BINARY:
-        case FIXED_LEN_BYTE_ARRAY:
+        case BINARY, FIXED_LEN_BYTE_ARRAY:
             return getParquetDecimalFromBinary(dictionary.decodeToBinary(id));
         default:
             throw new UnsupportedOperationException("Cannot convert parquet type to decimal type. Please check that "

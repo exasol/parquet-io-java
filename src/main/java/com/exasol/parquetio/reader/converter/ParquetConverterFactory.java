@@ -39,9 +39,7 @@ public final class ParquetConverterFactory {
     static ParquetConverter createPrimitiveConverter(final PrimitiveType primitiveType, final int index,
             final ValueHolder parentHolder) {
         switch (primitiveType.getPrimitiveTypeName()) {
-            case BOOLEAN:
-            case DOUBLE:
-            case FLOAT:
+            case BOOLEAN, DOUBLE, FLOAT:
                 return new ParquetPrimitiveConverter(index, parentHolder);
             case BINARY:
                 return createBinaryConverter(primitiveType, index, parentHolder);
@@ -114,8 +112,7 @@ public final class ParquetConverterFactory {
     private static ParquetConverter createLongConverter(final PrimitiveType primitiveType, final int index,
             final ValueHolder holder) {
         final LogicalTypeAnnotation logicalType = primitiveType.getLogicalTypeAnnotation();
-        if (logicalType instanceof TimestampLogicalTypeAnnotation) {
-            final TimestampLogicalTypeAnnotation timestampLogicalType = (TimestampLogicalTypeAnnotation) logicalType;
+        if (logicalType instanceof TimestampLogicalTypeAnnotation timestampLogicalType) {
             // Parquet Java exposes legacy types as normalized logical annotations, so the original
             // annotation source is unavailable here. Convert the effective logical annotation.
             return createTimestampConverter(timestampLogicalType.getUnit(), timestampLogicalType.isAdjustedToUTC(), index, holder);
