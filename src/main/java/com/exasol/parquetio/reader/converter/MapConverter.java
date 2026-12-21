@@ -26,8 +26,8 @@ final class MapConverter extends GroupConverter implements ParquetConverter {
     /**
      * Create a new map converter.
      *
-     * @param groupType map group type
-     * @param index field index
+     * @param groupType        map group type
+     * @param index            field index
      * @param parentDataHolder parent value holder
      */
     public MapConverter(final GroupType groupType, final int index, final ValueHolder parentDataHolder) {

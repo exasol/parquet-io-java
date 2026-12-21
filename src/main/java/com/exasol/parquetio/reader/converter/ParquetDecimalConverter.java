@@ -56,15 +56,15 @@ final class ParquetDecimalConverter extends PrimitiveConverter implements Parque
     private BigDecimal getParquetDecimalFromType(final Dictionary dictionary, final int id) {
         final PrimitiveTypeName primitiveTypeName = this.primitiveType.getPrimitiveTypeName();
         switch (primitiveTypeName) {
-        case INT32:
-            return getParquetDecimalFromLong(dictionary.decodeToInt(id));
-        case INT64:
-            return getParquetDecimalFromLong(dictionary.decodeToLong(id));
-        case BINARY, FIXED_LEN_BYTE_ARRAY:
-            return getParquetDecimalFromBinary(dictionary.decodeToBinary(id));
-        default:
-            throw new UnsupportedOperationException("Cannot convert parquet type to decimal type. Please check that "
-                    + "Parquet decimal type is stored as INT32, INT64, BINARY or FIXED_LEN_BYTE_ARRAY.");
+            case INT32:
+                return getParquetDecimalFromLong(dictionary.decodeToInt(id));
+            case INT64:
+                return getParquetDecimalFromLong(dictionary.decodeToLong(id));
+            case BINARY, FIXED_LEN_BYTE_ARRAY:
+                return getParquetDecimalFromBinary(dictionary.decodeToBinary(id));
+            default:
+                throw new UnsupportedOperationException("Cannot convert parquet type to decimal type. Please check that "
+                        + "Parquet decimal type is stored as INT32, INT64, BINARY or FIXED_LEN_BYTE_ARRAY.");
         }
     }
 
