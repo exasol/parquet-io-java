@@ -55,13 +55,14 @@
 | [Build Helper Maven Plugin][40]                         | [The MIT License][41]                          |
 | [Apache Maven GPG Plugin][42]                           | [Apache-2.0][1]                                |
 | [Central Publishing Maven Plugin][43]                   | [The Apache License, Version 2.0][1]           |
-| [JaCoCo :: Maven Plugin][44]                            | [EPL-2.0][45]                                  |
-| [error-code-crawler-maven-plugin][46]                   | [MIT License][47]                              |
-| [Git Commit Id Maven Plugin][48]                        | [GNU Lesser General Public License 3.0][49]    |
-| [Apache Maven Clean Plugin][50]                         | [Apache-2.0][1]                                |
-| [Apache Maven Resources Plugin][51]                     | [Apache-2.0][1]                                |
-| [Apache Maven Install Plugin][52]                       | [Apache-2.0][1]                                |
-| [Apache Maven Site Plugin][53]                          | [Apache-2.0][1]                                |
+| [Apache Maven Dependency Plugin][44]                    | [Apache-2.0][1]                                |
+| [JaCoCo :: Maven Plugin][45]                            | [EPL-2.0][46]                                  |
+| [error-code-crawler-maven-plugin][47]                   | [MIT License][48]                              |
+| [Git Commit Id Maven Plugin][49]                        | [GNU Lesser General Public License 3.0][50]    |
+| [Apache Maven Clean Plugin][51]                         | [Apache-2.0][1]                                |
+| [Apache Maven Resources Plugin][52]                     | [Apache-2.0][1]                                |
+| [Apache Maven Install Plugin][53]                       | [Apache-2.0][1]                                |
+| [Apache Maven Site Plugin][54]                          | [Apache-2.0][1]                                |
 
 [0]: https://parquet.apache.org
 [1]: https://www.apache.org/licenses/LICENSE-2.0.txt
@@ -107,13 +108,14 @@
 [41]: https://spdx.org/licenses/MIT.txt
 [42]: https://maven.apache.org/plugins/maven-gpg-plugin/
 [43]: https://central.sonatype.org
-[44]: https://www.jacoco.org/jacoco/trunk/doc/maven.html
-[45]: https://www.eclipse.org/legal/epl-2.0/
-[46]: https://github.com/exasol/error-code-crawler-maven-plugin/
-[47]: https://github.com/exasol/error-code-crawler-maven-plugin/blob/main/LICENSE
-[48]: https://github.com/git-commit-id/git-commit-id-maven-plugin
-[49]: http://www.gnu.org/licenses/lgpl-3.0.txt
-[50]: https://maven.apache.org/plugins/maven-clean-plugin/
-[51]: https://maven.apache.org/plugins/maven-resources-plugin/
-[52]: https://maven.apache.org/plugins/maven-install-plugin/
-[53]: https://maven.apache.org/plugins/maven-site-plugin/
+[44]: https://maven.apache.org/plugins/maven-dependency-plugin/
+[45]: https://www.jacoco.org/jacoco/trunk/doc/maven.html
+[46]: https://www.eclipse.org/legal/epl-2.0/
+[47]: https://github.com/exasol/error-code-crawler-maven-plugin/
+[48]: https://github.com/exasol/error-code-crawler-maven-plugin/blob/main/LICENSE
+[49]: https://github.com/git-commit-id/git-commit-id-maven-plugin
+[50]: http://www.gnu.org/licenses/lgpl-3.0.txt
+[51]: https://maven.apache.org/plugins/maven-clean-plugin/
+[52]: https://maven.apache.org/plugins/maven-resources-plugin/
+[53]: https://maven.apache.org/plugins/maven-install-plugin/
+[54]: https://maven.apache.org/plugins/maven-site-plugin/

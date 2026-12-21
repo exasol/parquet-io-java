@@ -40,6 +40,7 @@ Objenesis before 3.6 contains a type confusion vulnerability that allows code in
 * Updated `com.exasol:error-code-crawler-maven-plugin:2.1.2` to `2.1.3`
 * Updated `com.exasol:project-keeper-maven-plugin:5.8.0` to `5.9.0`
 * Updated `io.github.git-commit-id:git-commit-id-maven-plugin:10.0.1` to `10.0.2`
+* Added `org.apache.maven.plugins:maven-dependency-plugin:3.11.0`
 * Updated `org.apache.maven.plugins:maven-enforcer-plugin:3.6.3` to `3.7.0`
 * Updated `org.apache.maven.plugins:maven-surefire-plugin:3.6.0` to `3.6.1`
 * Updated `org.codehaus.mojo:build-helper-maven-plugin:3.6.2` to `3.9.0`

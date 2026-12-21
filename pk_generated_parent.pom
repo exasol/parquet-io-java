@@ -206,7 +206,7 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.6.1</version>
                 <configuration>
-                    <argLine>${argLine}</argLine>
+                    <argLine>-javaagent:${org.mockito:mockito-core:jar} ${argLine}</argLine>
                     <environmentVariables>
                         <EXASOL_TELEMETRY_DISABLE>true</EXASOL_TELEMETRY_DISABLE>
                     </environmentVariables>
@@ -418,6 +418,19 @@
                     <deploymentName>${central-publishing.deploymentName}</deploymentName>
                     <skipPublishing>${central-publishing.skipPublishing}</skipPublishing>
                 </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <version>3.11.0</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <!-- Allow resolving dependency placeholders like ${org.mockito:mockito-core:jar} -->
+                            <goal>properties</goal>
+                        </goals>
+                    </execution>
+                </executions>
             </plugin>
             <plugin>
                 <groupId>org.jacoco</groupId>
