@@ -47,7 +47,7 @@
             <!-- Fix CVE-2026-150713, CVE-2026-150714, CVE-2026-150715, CVE-2026-150716 in transitive dependency of parquet-hadoop -->
             <groupId>com.github.luben</groupId>
             <artifactId>zstd-jni</artifactId>
-            <version>1.6.0-2</version>
+            <version>1.6.0-3</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
@@ -128,7 +128,7 @@
             <plugin>
                 <groupId>org.itsallcode</groupId>
                 <artifactId>openfasttrace-maven-plugin</artifactId>
-                <version>3.1.0</version>
+                <version>3.2.0</version>
                 <executions>
                     <execution>
                         <id>trace-requirements</id>

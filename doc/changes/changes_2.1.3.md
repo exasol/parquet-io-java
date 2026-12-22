@@ -23,7 +23,7 @@ This release fixes the following vulnerabilities:
 
 ### Runtime Dependency Updates
 
-* Added `com.github.luben:zstd-jni:1.6.0-2`
+* Added `com.github.luben:zstd-jni:1.6.0-3`
 * Updated `org.apache.hadoop:hadoop-client-runtime:3.4.3` to `3.5.0`
 
 ### Test Dependency Updates
@@ -43,5 +43,6 @@ This release fixes the following vulnerabilities:
 * Updated `org.codehaus.mojo:build-helper-maven-plugin:3.6.2` to `3.9.0`
 * Updated `org.codehaus.mojo:flatten-maven-plugin:1.8.0` to `1.10.1`
 * Updated `org.codehaus.mojo:versions-maven-plugin:2.23.0` to `2.26.0`
+* Updated `org.itsallcode:openfasttrace-maven-plugin:3.1.0` to `3.2.0`
 * Updated `org.jacoco:jacoco-maven-plugin:0.8.15` to `0.8.16`
 * Updated `org.sonarsource.scanner.maven:sonar-maven-plugin:5.8.0.7211` to `5.9.0.7382`
