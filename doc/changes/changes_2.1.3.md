@@ -1,4 +1,4 @@
-# Parquet for Java 2.1.3, released 2026-12-21
+# Parquet for Java 2.1.3, released 2026-12-22
 
 Code name: Fix vulnerabilities in dependencies
 
