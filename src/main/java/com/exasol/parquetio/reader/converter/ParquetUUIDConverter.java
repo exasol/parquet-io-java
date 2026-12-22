@@ -10,17 +10,17 @@ import org.apache.parquet.io.api.PrimitiveConverter;
  * Converter for {@code UUID} annotated Parquet type.
  */
 // [impl->dsn~converting-logical-column-types~1]
- final class ParquetUUIDConverter extends PrimitiveConverter implements ParquetConverter {
+final class ParquetUUIDConverter extends PrimitiveConverter implements ParquetConverter {
     private final int index;
     private final ValueHolder holder;
 
     /**
      * Create a new UUID converter.
      *
-     * @param index field index
+     * @param index  field index
      * @param holder value holder
      */
-     ParquetUUIDConverter(final int index, final ValueHolder holder) {
+    ParquetUUIDConverter(final int index, final ValueHolder holder) {
         this.index = index;
         this.holder = holder;
     }
