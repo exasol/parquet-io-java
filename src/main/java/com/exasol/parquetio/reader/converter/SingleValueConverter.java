@@ -10,7 +10,7 @@ import org.apache.parquet.schema.PrimitiveType;
 /**
  * Converter for a repeated group that contains a single primitive value.
  */
- final class SingleValueConverter extends GroupConverter {
+final class SingleValueConverter extends GroupConverter {
     private final int index;
     private final ValueHolder parentDataHolder;
     private final ParquetConverter converter;
@@ -19,11 +19,11 @@ import org.apache.parquet.schema.PrimitiveType;
     /**
      * Create a new single value converter.
      *
-     * @param valueType value type
-     * @param index field index
+     * @param valueType        value type
+     * @param index            field index
      * @param parentDataHolder parent value holder
      */
-     SingleValueConverter(final PrimitiveType valueType, final int index, final ValueHolder parentDataHolder) {
+    SingleValueConverter(final PrimitiveType valueType, final int index, final ValueHolder parentDataHolder) {
         this.index = index;
         this.parentDataHolder = parentDataHolder;
         this.converter = ParquetConverterFactory.create(valueType, index, new ValueHolder() {

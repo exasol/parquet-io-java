@@ -1,3 +1,4 @@
+<!-- Generated and maintained by https://github.com/exasol/project-keeper -->
 # Security
 
 If you believe you have found a new security vulnerability in this repository, please report it to us as follows.

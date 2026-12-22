@@ -81,8 +81,8 @@ public class RowParquetChunkReader {
     }
 
     private Configuration getConfiguration(final InputFile file) {
-        if (file instanceof HadoopInputFile) {
-            return new Configuration(((HadoopInputFile) file).getConfiguration());
+        if (file instanceof HadoopInputFile hadoopInputFile) {
+            return new Configuration(hadoopInputFile.getConfiguration());
         } else {
             return new Configuration();
         }

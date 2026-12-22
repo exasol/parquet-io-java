@@ -14,7 +14,7 @@ final class ParquetTimestampNanosConverter extends PrimitiveConverter implements
     /**
      * Create a new timestamp nanos converter.
      *
-     * @param index field index
+     * @param index  field index
      * @param holder value holder
      */
     ParquetTimestampNanosConverter(final int index, final ValueHolder holder, final boolean adjustedToUTC) {
